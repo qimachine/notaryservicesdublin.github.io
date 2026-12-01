@@ -67,6 +67,7 @@ p { margin: 0 0 1em; }
 .brand { display: flex; align-items: center; gap: .75rem; color: #fff; text-decoration: none; }
 .brand:hover { color: #fff; }
 .brand-mark { color: var(--gold); display: grid; }
+.brand-mark img { height: 50px; width: auto; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 .brand-text strong { font-family: var(--serif); font-size: 1.15rem; }
 .brand-text small { font-size: .78rem; opacity: .8; letter-spacing: .03em; }
